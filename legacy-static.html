@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="FOSSCU is an open-source community where contributors learn together, build together, and ship projects through Shipyard."
+  />
+  <title>FOSSCU | Open Source, No Gatekeeping</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    body > :not(#root):not(script) {
+      display: none !important;
+    }
+  </style>
+  <script type="module" src="/src/main.jsx"></script>
+</head>
+<body>
+  <div id="root"></div>
+
+  <template id="static-backup" aria-hidden="true">
+  <div class="tnr-bg" aria-hidden="true">
+    <div class="tnr-bg-image"></div>
+    <div class="tnr-grid"></div>
+    <div class="tnr-orb tnr-orb-one"></div>
+    <div class="tnr-orb tnr-orb-two"></div>
+  </div>
+
+  <header class="tnr-header">
+    <a class="tnr-brand" href="#top" aria-label="FOSSCU home">
+      <span>FOSSCU</span>
+      <small>Free and Open Source Software Community United</small>
+    </a>
+
+    <nav class="tnr-nav" aria-label="Primary navigation">
+      <a href="#what-we-do">What We Do</a>
+      <a href="#shipyard">Shipyard</a>
+      <a href="#culture">Culture</a>
+      <a class="tnr-nav-cta" href="#join">Join</a>
+    </nav>
+  </header>
+
+  <main class="tnr-page" id="static-top" aria-hidden="true">
+    <section class="tnr-hero tnr-watch">
+      <div class="tnr-artifact-hero" aria-label="FOSSCU">
+        <h1 class="tnr-artifact-wordmark" aria-label="FOSSCU">
+          <span class="tnr-artifact-wordmark-copy">fosscu</span>
+          <svg class="tnr-artifact-wordmark-svg" viewBox="0 0 1400 360" aria-hidden="true">
+            <defs>
+              <text class="tnr-artifact-wordmark-shape" dominant-baseline="middle" id="tnr-artifact-fosscu-shape" text-anchor="middle" x="50%" y="50%">fosscu</text>
+              <mask id="tnr-artifact-fosscu-mask" maskUnits="userSpaceOnUse">
+                <rect width="1400" height="360" fill="black"></rect>
+                <use href="#tnr-artifact-fosscu-shape" fill="white"></use>
+              </mask>
+            </defs>
+
+            <g class="tnr-artifact-glyphs" mask="url(#tnr-artifact-fosscu-mask)">
+              <text x="-18" y="18">4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T</text>
+              <text x="-6" y="30">R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4</text>
+              <text x="-18" y="42">T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4</text>
+              <text x="-6" y="54">#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT</text>
+              <text x="-18" y="66">xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+</text>
+              <text x="-6" y="78">34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*</text>
+              <text x="-18" y="90">+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3T</text>
+              <text x="-6" y="102">*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#</text>
+              <text x="-18" y="114">4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T</text>
+              <text x="-6" y="126">R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4</text>
+              <text x="-18" y="138">T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4</text>
+              <text x="-6" y="150">#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT</text>
+              <text x="-18" y="162">xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+</text>
+              <text x="-6" y="174">34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*</text>
+              <text x="-18" y="186">+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3T</text>
+              <text x="-6" y="198">*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#</text>
+              <text x="-18" y="210">4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T</text>
+              <text x="-6" y="222">R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4</text>
+              <text x="-18" y="234">T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4</text>
+              <text x="-6" y="246">#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT</text>
+              <text x="-18" y="258">xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+</text>
+              <text x="-6" y="270">34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*T+x#.34R*</text>
+              <text x="-18" y="282">+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3Tx4#*.+R3T</text>
+              <text x="-6" y="294">*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#R3+x.*4T#</text>
+              <text x="-18" y="306">4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T+#*x:.4R3T</text>
+              <text x="-6" y="318">R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4#3x*.R+T4</text>
+              <text x="-18" y="330">T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4+x#*.T3R4</text>
+              <text x="-6" y="342">#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT3*x+.#4RT</text>
+              <text x="-18" y="354">xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+43#*.xTR+</text>
+            </g>
+          </svg>
+        </h1>
+
+        <div class="tnr-artifact-hero-meta" aria-hidden="true">
+          <p>
+            <span>Open source.</span>
+            <span>Reimagined.</span>
+          </p>
+          <p>
+            FOSSCU helps curious contributors learn the craft, find collaborators,
+            and ship work that belongs to the commons.
+          </p>
+        </div>
+      </div>
+
+      <div class="tnr-hero-grid">
+        <div class="tnr-hero-copy">
+          <p class="tnr-eyebrow">Open source contribution crew</p>
+          <h2 class="tnr-hero-heading">
+            Open source,
+            <span>no gatekeeping.</span>
+          </h2>
+          <p class="tnr-hero-lede">
+            FOSSCU helps curious contributors learn the craft, find collaborators,
+            and ship work that belongs to the commons.
+          </p>
+          <div class="tnr-actions">
+            <a class="tnr-btn tnr-btn-primary" href="#shipyard">Enter Shipyard</a>
+            <a class="tnr-btn tnr-btn-secondary" href="#what-we-do">See the system</a>
+          </div>
+        </div>
+
+        <aside class="tnr-panel tnr-hero-card">
+          <p class="tnr-number">( 01 )</p>
+          <h2>The engine behind first PRs, real projects, and public launches.</h2>
+          <p>
+            We turn contribution anxiety into a clear loop: learn the tools,
+            build with peers, ship in public, then help the next contributor.
+          </p>
+          <div class="tnr-signal-grid" aria-label="Contribution loop">
+            <span>Fork</span>
+            <span>Clone</span>
+            <span>Build</span>
+            <span>Ship</span>
+          </div>
+        </aside>
+      </div>
+
+      <div class="tnr-marquee" aria-label="FOSSCU contribution loop">
+        <div class="tnr-marquee-track">
+          <span>Learn in public</span>
+          <span>Build with peers</span>
+          <span>Submit the pull request</span>
+          <span>Shipyard demos</span>
+          <span>Give back</span>
+          <span>Learn in public</span>
+          <span>Build with peers</span>
+          <span>Submit the pull request</span>
+          <span>Shipyard demos</span>
+          <span>Give back</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="tnr-intro-strip tnr-watch" aria-label="FOSSCU at a glance">
+      <div>
+        <span>ESTD.</span>
+        <strong>Community-built</strong>
+      </div>
+      <div>
+        <span>FOCUS</span>
+        <strong>Open contribution</strong>
+      </div>
+      <div>
+        <span>FLAGSHIP</span>
+        <strong>Shipyard</strong>
+      </div>
+      <div>
+        <span>MODE</span>
+        <strong>Build, ship, celebrate</strong>
+      </div>
+    </section>
+
+    <section class="tnr-split-statement tnr-watch">
+      <p>We</p>
+      <div class="tnr-panel tnr-statement-card">
+        <span>move</span>
+        <strong>contributors</strong>
+      </div>
+      <p>forward</p>
+    </section>
+
+    <section class="tnr-block tnr-watch" id="static-what-we-do">
+      <div class="tnr-section-heading">
+        <p class="tnr-eyebrow">What We Do</p>
+        <h2>We make open source easier to start and harder to quit.</h2>
+        <p>
+          FOSSCU creates a practical path for students and builders who want to
+          contribute to meaningful projects, grow technical confidence, and work
+          with people who care about the same mission.
+        </p>
+      </div>
+
+      <div class="tnr-feature-grid">
+        <article class="tnr-panel tnr-feature-card tnr-feature-card-wide">
+          <p class="tnr-number">( 1 )</p>
+          <h3>Contribution onboarding</h3>
+          <p>
+            Learn how issues, pull requests, reviews, docs, and maintainers fit
+            together before the first contribution feels overwhelming.
+          </p>
+        </article>
+
+        <article class="tnr-panel tnr-feature-card">
+          <p class="tnr-number">( 2 )</p>
+          <h3>Build circles</h3>
+          <p>
+            Find peers, ask beginner-safe questions, and turn ideas into
+            prototypes with a community rhythm around you.
+          </p>
+        </article>
+
+        <article class="tnr-panel tnr-feature-card">
+          <p class="tnr-number">( 3 )</p>
+          <h3>Project showcases</h3>
+          <p>
+            Share the work, get feedback, celebrate momentum, and discover what
+            other contributors are shipping.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tnr-shipyard tnr-watch" id="static-shipyard">
+      <div class="tnr-panel tnr-shipyard-visual" aria-label="Shipyard launch illustration">
+        <div class="tnr-dock-line"></div>
+        <div class="tnr-ship-card">
+          <span>SHIPYARD</span>
+          <strong>Monthly launch deck</strong>
+        </div>
+        <div class="tnr-container-stack">
+          <span>Code</span>
+          <span>Docs</span>
+          <span>Demos</span>
+          <span>PRs</span>
+        </div>
+      </div>
+
+      <div class="tnr-shipyard-copy">
+        <p class="tnr-eyebrow">Flagship initiative</p>
+        <h2>Welcome to Shipyard.</h2>
+        <p>
+          Shipyard is FOSSCU's monthly gathering where open-source enthusiasts
+          build, launch, and celebrate projects together.
+        </p>
+        <div class="tnr-steps">
+          <article>
+            <span>01</span>
+            <h3>Collaborate</h3>
+            <p>Work with fellow developers, designers, writers, and maintainers.</p>
+          </article>
+
+          <article>
+            <span>02</span>
+            <h3>Ship</h3>
+            <p>Launch open-source projects through a simple contribution flow.</p>
+          </article>
+
+          <article>
+            <span>03</span>
+            <h3>Celebrate</h3>
+            <p>Showcase progress so every builder sees their work move forward.</p>
+          </article>
+        </div>
+        <a class="tnr-btn tnr-btn-primary" href="https://fosscu.org/shipyard" target="_blank" rel="noreferrer">
+          Open Shipyard
+        </a>
+      </div>
+    </section>
+
+    <section class="tnr-block tnr-watch">
+      <div class="tnr-section-heading tnr-section-heading-row">
+        <div>
+          <p class="tnr-eyebrow">Use Cases</p>
+          <h2>Different entry points. Same contribution runway.</h2>
+        </div>
+        <p>
+          Whether someone is opening GitHub for the first time or preparing a
+          real project for public use, FOSSCU gives them a next step.
+        </p>
+      </div>
+
+      <div class="tnr-use-case-list">
+        <article>
+          <span>First PR?</span>
+          <p>Start with a guided path through issues, forks, commits, and review etiquette.</p>
+        </article>
+
+        <article>
+          <span>Project idea?</span>
+          <p>Bring it to the community, find collaborators, and turn it into something demoable.</p>
+        </article>
+
+        <article>
+          <span>Need feedback?</span>
+          <p>Use showcases and build circles to test, polish, and improve before launch.</p>
+        </article>
+
+        <article>
+          <span>Ready to help?</span>
+          <p>Grow from contributor to mentor by helping others cross the same bridge.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="tnr-network tnr-watch" id="static-culture">
+      <div class="tnr-section-heading">
+        <p class="tnr-eyebrow">Culture</p>
+        <h2>A community network that keeps the lights on for builders.</h2>
+        <p>
+          The point is not only to make projects. It is to make contributors
+          who understand collaboration, documentation, review, care, and the
+          long-term habits that make open source work.
+        </p>
+      </div>
+
+      <div class="tnr-metric-grid">
+        <article class="tnr-panel tnr-metric-card">
+          <strong>01</strong>
+          <span>Beginner-safe contribution spaces</span>
+        </article>
+
+        <article class="tnr-panel tnr-metric-card">
+          <strong>02</strong>
+          <span>Resource paths for self-paced learning</span>
+        </article>
+
+        <article class="tnr-panel tnr-metric-card">
+          <strong>03</strong>
+          <span>Community events, workshops, and sprints</span>
+        </article>
+
+        <article class="tnr-panel tnr-metric-card">
+          <strong>04</strong>
+          <span>Public demos through Shipyard</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="tnr-panel tnr-cta tnr-watch" id="static-join">
+      <p class="tnr-eyebrow">Ready?</p>
+      <h2>Bring your curiosity. We will help you find the next contribution.</h2>
+      <p>
+        Start with the official FOSSCU site, explore Shipyard, or jump into the
+        community resources when you are ready to build.
+      </p>
+      <div class="tnr-actions">
+        <a class="tnr-btn tnr-btn-primary" href="https://fosscu.org/" target="_blank" rel="noreferrer">
+          Visit FOSSCU
+        </a>
+        <a class="tnr-btn tnr-btn-secondary" href="https://fosscu.org/shipyard" target="_blank" rel="noreferrer">
+          Explore Shipyard
+        </a>
+        <a class="tnr-btn tnr-btn-secondary" href="https://fosscu.org/resources" target="_blank" rel="noreferrer">
+          Open Resources
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="tnr-footer">
+    <div>
+      <strong>FOSSCU</strong>
+      <span>Open source contribution, built together.</span>
+    </div>
+    <button class="tnr-back-to-top" type="button">Back to top</button>
+  </footer>
+
+  <div class="background-container" aria-hidden="true">
+    <div class="overlay"></div>
+    <div class="glow glow-left"></div>
+    <div class="glow glow-right"></div>
+  </div>
+
+  <main class="page-shell" id="legacy-top" aria-hidden="true">
+    <section class="hero-section">
+      <div class="hero-copy">
+        <p class="eyebrow">Open Source Club</p>
+        <h1>Hi! We are <span>FOSSCU</span></h1>
+        <p class="subtitle">
+          A student-led open source community for curious builders who want to
+          learn in public, ship with others, and grow by giving back.
+        </p>
+        <p class="hero-text">
+          From first pull requests to community showcases, we make the path
+          into open source feel welcoming, practical, and worth returning to.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#build-log" class="btn btn-primary">Explore the Build Log</a>
+          <a href="#camp" class="btn btn-secondary">Join the Community</a>
+        </div>
+      </div>
+
+      <aside class="glass-panel hero-panel">
+        <p class="card-kicker">Current Pulse</p>
+        <h2>Where first contributions stop feeling intimidating.</h2>
+        <p>
+          We keep the room beginner-safe, builder-first, and full of people who
+          are willing to learn out loud together.
+        </p>
+
+        <div class="mini-grid">
+          <article class="mini-card">
+            <span>Monthly anchor</span>
+            <strong>Shipyard</strong>
+            <p>Build, launch, and celebrate open-source work together.</p>
+          </article>
+
+          <article class="mini-card">
+            <span>Learning paths</span>
+            <strong>Frontend to AI</strong>
+            <p>Curated tracks that turn noise into direction.</p>
+          </article>
+
+          <article class="mini-card">
+            <span>Culture</span>
+            <strong>Open to all</strong>
+            <p>Beginners and returning contributors both belong here.</p>
+          </article>
+
+          <article class="mini-card">
+            <span>Community rhythm</span>
+            <strong>Show. Share. Repeat.</strong>
+            <p>Regular meetups keep momentum from fading out.</p>
+          </article>
+        </div>
+      </aside>
+    </section>
+
+    <nav class="path-panel glass-panel" aria-label="Choose your path">
+      <p class="path-label">Choose your path</p>
+      <div class="path-links">
+        <a class="path-link active" href="#build-log" data-spy="build-log">
+          <span>01</span>
+          <strong>The Builds</strong>
+          <small>See the public-facing initiatives.</small>
+        </a>
+        <a class="path-link" href="#quest-log" data-spy="quest-log">
+          <span>02</span>
+          <strong>The Rhythm</strong>
+          <small>Understand how the community moves.</small>
+        </a>
+        <a class="path-link" href="#camp" data-spy="camp">
+          <span>03</span>
+          <strong>The Join</strong>
+          <small>Find your way into the room.</small>
+        </a>
+      </div>
+    </nav>
+
+    <section class="story-section" id="build-log" data-scroll-section>
+      <div class="section-intro">
+        <p class="section-mark">Build Log</p>
+        <h2>A selection of the spaces where FOSSCU comes alive.</h2>
+        <p>
+          Our public-facing initiatives are designed to help students learn,
+          contribute, connect, and keep their open-source journey moving.
+        </p>
+      </div>
+
+      <div class="build-grid">
+        <article class="glass-panel build-card build-card-featured">
+          <div class="card-top">
+            <span>Flagship gathering</span>
+            <a href="https://fosscu.org/shipyard" target="_blank" rel="noreferrer">Visit page</a>
+          </div>
+          <h3>Shipyard</h3>
+          <p>
+            FOSSCU's monthly builder gathering where projects get shipped,
+            demos get shared, and progress becomes something the whole
+            community can rally around.
+          </p>
+          <ul class="tag-list" aria-label="Shipyard highlights">
+            <li>Monthly</li>
+            <li>Showcase-driven</li>
+            <li>Collaborative</li>
+          </ul>
+        </article>
+
+        <article class="glass-panel build-card">
+          <div class="card-top">
+            <span>Learning vault</span>
+            <a href="https://fosscu.org/resources" target="_blank" rel="noreferrer">Explore</a>
+          </div>
+          <h3>Developer Resources</h3>
+          <p>
+            Curated tracks across frontend, backend, web3, app development, and
+            AI so students can grow with a clearer route forward.
+          </p>
+          <ul class="tag-list" aria-label="Developer Resources highlights">
+            <li>Curated tracks</li>
+            <li>Self-paced</li>
+            <li>Skill building</li>
+          </ul>
+        </article>
+
+        <article class="glass-panel build-card">
+          <div class="card-top">
+            <span>Community support</span>
+            <a href="https://fosscu.org/about" target="_blank" rel="noreferrer">Read more</a>
+          </div>
+          <h3>Beginner Mentorship</h3>
+          <p>
+            Practical guidance through the early friction of open source:
+            issues, pull requests, collaboration, confidence, and consistency.
+          </p>
+          <ul class="tag-list" aria-label="Beginner Mentorship highlights">
+            <li>Open to all</li>
+            <li>Peer guidance</li>
+            <li>Confidence building</li>
+          </ul>
+        </article>
+
+        <article class="glass-panel build-card">
+          <div class="card-top">
+            <span>People behind it</span>
+            <a href="https://fosscu.org/teams" target="_blank" rel="noreferrer">Meet the team</a>
+          </div>
+          <h3>Volunteer Network</h3>
+          <p>
+            Council members, volunteers, and organizers who keep the club
+            active, welcoming, and sustainable for the next wave of builders.
+          </p>
+          <ul class="tag-list" aria-label="Volunteer Network highlights">
+            <li>Student-led</li>
+            <li>Distributed roles</li>
+            <li>Community care</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section" id="quest-log" data-scroll-section>
+      <div class="section-intro">
+        <p class="section-mark">Quest Log</p>
+        <h2>The community rhythm behind the momentum.</h2>
+        <p>
+          FOSSCU is built around a repeatable loop that helps students learn,
+          build, share their work, and return ready to help someone else.
+        </p>
+      </div>
+
+      <div class="quest-layout">
+        <article class="glass-panel quest-timeline">
+          <div class="timeline-item">
+            <span>01</span>
+            <div>
+              <h3>Learn together</h3>
+              <p>
+                Explore curated tracks across frontend, backend, app
+                development, web3, and AI without feeling lost in the noise.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span>02</span>
+            <div>
+              <h3>Build in public</h3>
+              <p>
+                Work on projects, experiments, and small wins with peers so
+                progress becomes visible and feedback becomes normal.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span>03</span>
+            <div>
+              <h3>Show the work</h3>
+              <p>
+                Demos, showcases, and project sharing help turn shipping into a
+                habit instead of a once-in-a-while event.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span>04</span>
+            <div>
+              <h3>Give back</h3>
+              <p>
+                The next step after learning is helping, whether that means
+                mentoring, writing docs, hosting, or simply staying generous.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <div class="quest-stack">
+          <article class="glass-panel quest-note">
+            <p class="card-kicker">Recurring</p>
+            <h3>Meetups and study circles</h3>
+            <p>
+              Low-pressure spaces to ask questions, learn out loud, and keep
+              moving with peers who are figuring things out too.
+            </p>
+          </article>
+
+          <article class="glass-panel quest-note">
+            <p class="card-kicker">Hands-on</p>
+            <h3>Workshops and bootcamps</h3>
+            <p>
+              Focused sessions that turn abstract concepts into real workflows,
+              from tooling basics to collaborative project building.
+            </p>
+          </article>
+
+          <article class="glass-panel quest-note">
+            <p class="card-kicker">Builder energy</p>
+            <h3>Project showcases</h3>
+            <p>
+              A public reason to ship something tangible, polish it, and learn
+              from the way others approach their work.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="backpack" data-scroll-section>
+      <div class="section-intro">
+        <p class="section-mark">From the Backpack</p>
+        <h2>What members get to explore inside the community.</h2>
+        <p>
+          FOSSCU is not just a club calendar. It is a toolkit of tracks,
+          habits, and support systems that help students keep building.
+        </p>
+      </div>
+
+      <div class="backpack-grid">
+        <article class="glass-panel pack-card">
+          <p class="card-kicker">Foundations</p>
+          <h3>Open source basics</h3>
+          <div class="chip-list">
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Issues</span>
+            <span>Pull Requests</span>
+            <span>Docs</span>
+          </div>
+        </article>
+
+        <article class="glass-panel pack-card">
+          <p class="card-kicker">Frontend</p>
+          <h3>Interfaces that feel alive</h3>
+          <div class="chip-list">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>React</span>
+            <span>UI systems</span>
+          </div>
+        </article>
+
+        <article class="glass-panel pack-card">
+          <p class="card-kicker">Backend</p>
+          <h3>APIs, logic, and data</h3>
+          <div class="chip-list">
+            <span>Node.js</span>
+            <span>REST APIs</span>
+            <span>Databases</span>
+            <span>Auth</span>
+            <span>System thinking</span>
+          </div>
+        </article>
+
+        <article class="glass-panel pack-card">
+          <p class="card-kicker">Emerging tracks</p>
+          <h3>Web3, AI, and experiments</h3>
+          <div class="chip-list">
+            <span>LLMs</span>
+            <span>Prompting</span>
+            <span>Automation</span>
+            <span>Web3</span>
+            <span>Rapid prototyping</span>
+          </div>
+        </article>
+
+        <article class="glass-panel pack-card">
+          <p class="card-kicker">Builder habits</p>
+          <h3>How people keep momentum</h3>
+          <div class="chip-list">
+            <span>Code reviews</span>
+            <span>Pair learning</span>
+            <span>Shipping</span>
+            <span>Feedback loops</span>
+            <span>Consistency</span>
+          </div>
+        </article>
+
+        <article class="glass-panel pack-card">
+          <p class="card-kicker">Community skills</p>
+          <h3>Leadership through contribution</h3>
+          <div class="chip-list">
+            <span>Mentorship</span>
+            <span>Hosting</span>
+            <span>Collaboration</span>
+            <span>Community care</span>
+            <span>Event support</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section" id="realm" data-scroll-section>
+      <div class="section-intro">
+        <p class="section-mark">Community Realm</p>
+        <h2>What defines the room around the work.</h2>
+        <p>
+          FOSSCU is organized around openness, student ownership, and the kind
+          of consistent generosity that helps people keep showing up.
+        </p>
+      </div>
+
+      <div class="realm-layout">
+        <article class="glass-panel realm-summary">
+          <p class="card-kicker">Culture</p>
+          <h3>Student-led, beginner-safe, builder-first.</h3>
+          <p>
+            The club is built so that curiosity counts for something. You do
+            not need to arrive with a polished resume to belong here. You just
+            need a willingness to learn and contribute.
+          </p>
+
+          <div class="realm-points">
+            <div>
+              <span>Open door</span>
+              <strong>Beginners welcome</strong>
+            </div>
+            <div>
+              <span>Cadence</span>
+              <strong>Regular meetups</strong>
+            </div>
+            <div>
+              <span>Approach</span>
+              <strong>Learn by building</strong>
+            </div>
+            <div>
+              <span>Outcome</span>
+              <strong>Growth with community</strong>
+            </div>
+          </div>
+        </article>
+
+        <div class="realm-links">
+          <article class="glass-panel link-card">
+            <p class="card-kicker">Official page</p>
+            <h3>About FOSSCU</h3>
+            <p>Read the club story and what the community stands for.</p>
+            <a href="https://fosscu.org/about" target="_blank" rel="noreferrer">Visit about page</a>
+          </article>
+
+          <article class="glass-panel link-card">
+            <p class="card-kicker">Learning hub</p>
+            <h3>Resource Library</h3>
+            <p>Browse tracks built to help students move with more clarity.</p>
+            <a href="https://fosscu.org/resources" target="_blank" rel="noreferrer">Open resources</a>
+          </article>
+
+          <article class="glass-panel link-card">
+            <p class="card-kicker">Gathering point</p>
+            <h3>Shipyard</h3>
+            <p>See the event that anchors the calendar and the builder energy.</p>
+            <a href="https://fosscu.org/shipyard" target="_blank" rel="noreferrer">Explore Shipyard</a>
+          </article>
+
+          <article class="glass-panel link-card">
+            <p class="card-kicker">People</p>
+            <h3>Community Team</h3>
+            <p>Meet the organizers and volunteers behind the momentum.</p>
+            <a href="https://fosscu.org/teams" target="_blank" rel="noreferrer">Meet the team</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section camp-section" id="camp" data-scroll-section>
+      <div class="glass-panel camp-panel">
+        <div class="camp-copy">
+          <p class="section-mark">Rest at the Camp</p>
+          <h2>Start small. Keep showing up. Grow with the room.</h2>
+          <p>
+            If you want a club that values curiosity, practice, and shared
+            learning, this is your invitation. Come in with questions and leave
+            with momentum.
+          </p>
+
+          <div class="hero-actions">
+            <a href="https://fosscu.org/about" target="_blank" rel="noreferrer" class="btn btn-primary">
+              Visit Official Site
+            </a>
+            <a href="https://fosscu.org/resources" target="_blank" rel="noreferrer" class="btn btn-secondary">
+              Browse Learning Paths
+            </a>
+          </div>
+        </div>
+
+        <div class="camp-steps">
+          <article class="step-row">
+            <span>01</span>
+            <div>
+              <h3>Show up</h3>
+              <p>Join a meetup, session, or event and get a feel for the room.</p>
+            </div>
+          </article>
+
+          <article class="step-row">
+            <span>02</span>
+            <div>
+              <h3>Pick a path</h3>
+              <p>Choose a learning track, project idea, or contribution goal you can sustain.</p>
+            </div>
+          </article>
+
+          <article class="step-row">
+            <span>03</span>
+            <div>
+              <h3>Build and share</h3>
+              <p>Ship something small, talk about what you learned, and let feedback sharpen the next step.</p>
+            </div>
+          </article>
+
+          <article class="step-row">
+            <span>04</span>
+            <div>
+              <h3>Give back</h3>
+              <p>Return as a guide, collaborator, or organizer so the circle stays open for others.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="story-section" id="side-quests" data-scroll-section>
+      <div class="section-intro">
+        <p class="section-mark">Side Quests</p>
+        <h2>The moments that make the community feel alive in between milestones.</h2>
+        <p>
+          The magic is not only in the big events. It is also in the smaller
+          touchpoints that keep students learning together.
+        </p>
+      </div>
+
+      <div class="side-grid">
+        <article class="glass-panel side-card">
+          <p class="card-kicker">Study circles</p>
+          <h3>Peer-to-peer learning</h3>
+          <p>Sessions where people ask questions early and make progress without needing perfect answers first.</p>
+        </article>
+
+        <article class="glass-panel side-card">
+          <p class="card-kicker">Bootcamps</p>
+          <h3>Hands-on sprints</h3>
+          <p>Focused bursts of building that help students go from theory to something tangible much faster.</p>
+        </article>
+
+        <article class="glass-panel side-card">
+          <p class="card-kicker">Showcases</p>
+          <h3>Public demos</h3>
+          <p>A reason to finish, present, and learn from how others solve similar problems in the wild.</p>
+        </article>
+
+        <article class="glass-panel side-card">
+          <p class="card-kicker">Support</p>
+          <h3>Contributor help</h3>
+          <p>Friendly guidance on first PRs, collaboration etiquette, and the awkward parts of getting unstuck.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="story-section" id="rewards" data-scroll-section>
+      <div class="section-intro">
+        <p class="section-mark">Quest Rewards</p>
+        <h2>What members carry forward from the experience.</h2>
+        <p>
+          The outcome is bigger than a single event. FOSSCU helps people build
+          confidence, community habits, and real contribution muscle.
+        </p>
+      </div>
+
+      <div class="glass-panel rewards-panel">
+        <article class="reward-item">
+          <span>01</span>
+          <p>Confidence with first contributions, code collaboration, and speaking about your work in public.</p>
+        </article>
+
+        <article class="reward-item">
+          <span>02</span>
+          <p>Practical exposure to open-source culture through regular meetups, projects, and community support.</p>
+        </article>
+
+        <article class="reward-item">
+          <span>03</span>
+          <p>Access to mentorship, learning paths, and builder friendships that make consistency easier to sustain.</p>
+        </article>
+
+        <article class="reward-item">
+          <span>04</span>
+          <p>Opportunities to grow into leadership, volunteering, and helping newcomers feel welcome in tech.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="section-mark">Let's build the future.</p>
+    <h2>Come in with curiosity. Leave with momentum.</h2>
+    <p>
+      FOSSCU is built for students who want to learn, contribute, and grow
+      together in public.
+    </p>
+
+    <div class="footer-actions">
+      <a href="https://fosscu.org/about" target="_blank" rel="noreferrer" class="btn btn-primary">
+        Visit Official Site
+      </a>
+      <a href="https://fosscu.org/shipyard" target="_blank" rel="noreferrer" class="btn btn-secondary">
+        Explore Shipyard
+      </a>
+      <a href="https://fosscu.org/resources" target="_blank" rel="noreferrer" class="btn btn-secondary">
+        Open Resources
+      </a>
+    </div>
+
+    <div class="footer-meta">
+      <span>FOSSCU</span>
+      <span>Built around open collaboration.</span>
+    </div>
+  </footer>
+
+  </template>
+</body>
+</html>
